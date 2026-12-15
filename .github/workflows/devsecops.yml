@@ -50,6 +50,7 @@ jobs:
       - name: Bandit static application security testing
         run: |
           mkdir -p security-reports
+          python -m bandit -r src scripts -l -i --exit-zero -f json -o security-reports/bandit-full.json
           python -m bandit -r src scripts \
             -ll -ii \
             -f json \

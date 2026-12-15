@@ -258,3 +258,21 @@ risk management, and DevSecOps.
 ### Security Documentation
 
 ![Security Documentation](docs/screenshots/security-documentation.png)
+
+## Security Analysis Results
+
+| Security metric | Result |
+|---|---:|
+| High-severity SAST findings | 0 |
+| Medium-severity SAST findings | 0 |
+| Low-severity SAST findings | 3 reviewed |
+| Scan errors | 0 |
+| Gitleaks detected secrets in reviewed scan | 0 |
+| Blocking security gate | Passed |
+
+All three low-severity findings were reviewed.
+Two represent acceptable subprocess usage under the
+current design, and one is a false positive.
+
+See the [Security Scan Review](docs/SECURITY_SCAN_REVIEW.md)
+for detailed findings and dispositions.

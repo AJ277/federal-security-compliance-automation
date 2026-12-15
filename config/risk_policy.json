@@ -1,0 +1,42 @@
+﻿{
+    "ac-2": {
+        "likelihood": 4,
+        "impact": 5,
+        "owner": "Identity and Access Management",
+        "rationale": "Enabled terminated accounts may permit unauthorized access.",
+        "remediation": "Disable terminated and overdue inactive accounts.",
+        "milestone": "Review account inventory and verify account disablement."
+    },
+    "ac-6": {
+        "likelihood": 4,
+        "impact": 4,
+        "owner": "Identity and Access Management",
+        "rationale": "Unapproved administrative privileges increase exposure to misuse.",
+        "remediation": "Revoke unauthorized privileges and validate role assignments.",
+        "milestone": "Complete privileged account access review."
+    },
+    "au-6": {
+        "likelihood": 3,
+        "impact": 3,
+        "owner": "Security Operations Center",
+        "rationale": "Delayed audit reviews may prevent timely incident detection.",
+        "remediation": "Complete overdue audit reviews and enforce review schedules.",
+        "milestone": "Verify audit review records and scheduling."
+    },
+    "ra-5": {
+        "likelihood": 3,
+        "impact": 4,
+        "owner": "Vulnerability Management",
+        "rationale": "Overdue scans may leave vulnerabilities unidentified.",
+        "remediation": "Perform overdue vulnerability scans and review findings.",
+        "milestone": "Complete vulnerability scan and document results."
+    },
+    "si-2": {
+        "likelihood": 4,
+        "impact": 5,
+        "owner": "Infrastructure Operations",
+        "rationale": "Overdue critical patches may expose systems to exploitation.",
+        "remediation": "Deploy outstanding critical security patches.",
+        "milestone": "Verify patch installation and perform follow-up validation."
+    }
+}

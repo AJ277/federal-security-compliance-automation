@@ -1,0 +1,32 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+.env
+*.db
+*.sqlite
+*.sqlite3
+data/raw/
+data/processed/
+reports/generated/
+
+# Generated security scan reports
+security-reports/
+
+# Local development files
+.vscode/
+.idea/
+*.log
+*.zip
+Thumbs.db
+.DS_Store
+
+# Credentials and private keys
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json

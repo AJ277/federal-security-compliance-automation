@@ -1,0 +1,30 @@
+﻿{
+    "system_name": "Federal Administrative Information System",
+    "system_id": "FAIS-001",
+    "environment": "Synthetic demonstration",
+    "impact_level": "Moderate",
+    "control_framework": "NIST SP 800-53 Rev 5.2.0",
+    "assessment_framework": "NIST SP 800-53A Rev 5.2.0",
+    "assessment_scope": [
+        "ac-2",
+        "ac-3",
+        "ac-6",
+        "au-2",
+        "au-6",
+        "cm-2",
+        "ia-2",
+        "ir-4",
+        "ra-5",
+        "si-2",
+        "si-4",
+        "cp-9"
+    ],
+    "policy_parameters": {
+        "inactive_account_days": 90,
+        "vulnerability_scan_interval_days": 30,
+        "critical_patch_deadline_days": 15,
+        "backup_interval_hours": 24,
+        "audit_review_interval_days": 7,
+        "mfa_required": true
+    }
+}

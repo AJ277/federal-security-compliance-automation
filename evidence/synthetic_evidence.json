@@ -1,0 +1,89 @@
+﻿{
+    "system_id": "FAIS-001",
+    "synthetic": true,
+    "assessment_date": "2026-12-15",
+    "records": {
+        "ac-2": [
+            {
+                "id": "USER-001",
+                "terminated": false,
+                "inactive_days": 12
+            },
+            {
+                "id": "USER-002",
+                "terminated": true,
+                "inactive_days": 120
+            }
+        ],
+        "ac-3": [
+            {
+                "id": "ACCESS-001",
+                "access_authorized": true
+            }
+        ],
+        "ac-6": [
+            {
+                "id": "ADMIN-001",
+                "privilege_approved": true
+            },
+            {
+                "id": "ADMIN-002",
+                "privilege_approved": false
+            }
+        ],
+        "au-2": [
+            {
+                "id": "LOG-001",
+                "authentication_logging": true,
+                "administrative_logging": true,
+                "account_change_logging": true
+            }
+        ],
+        "au-6": [
+            {
+                "id": "AUDIT-001",
+                "last_review_days": 10
+            }
+        ],
+        "cm-2": [
+            {
+                "id": "SERVER-001",
+                "baseline_documented": true,
+                "baseline_approved": true
+            }
+        ],
+        "ia-2": [
+            {
+                "id": "IDENTITY-001",
+                "unique_identity": true,
+                "authentication_verified": true
+            }
+        ],
+        "ir-4": [
+            {
+                "id": "INCIDENT-001",
+                "incident_procedure_available": true
+            }
+        ],
+        "ra-5": [
+            {
+                "id": "SCAN-001",
+                "last_scan_days": 45
+            }
+        ],
+        "si-2": [
+            {
+                "id": "PATCH-001",
+                "critical_patch_outstanding": true,
+                "patch_age_days": 22
+            }
+        ],
+        "si-4": [],
+        "cp-9": [
+            {
+                "id": "BACKUP-001",
+                "last_successful_backup_hours": 12
+            }
+        ]
+    }
+}

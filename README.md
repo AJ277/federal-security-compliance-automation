@@ -1,5 +1,7 @@
 ﻿# Federal Security Compliance Automation Platform
 
+[![DevSecOps Pipeline](https://github.com/AJ277/federal-security-compliance-automation/actions/workflows/devsecops.yml/badge.svg?branch=main)](https://github.com/AJ277/federal-security-compliance-automation/actions/workflows/devsecops.yml)
+
 An automated cybersecurity governance, risk, and compliance
 (GRC) platform demonstrating federal security control
 assessment, risk management, evidence validation, and
